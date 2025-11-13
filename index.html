@@ -12,28 +12,44 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css" >
+    <link rel="stylesheet" href="about.css" >
+    <link rel="stylesheet" href="contact.css" >
+    
   </head>
   <body>
     <div class="grid-container">
+     
       <div class="top-bar">
         <a class="logo" href="">My Portfolio</a>
         <ul>
-          <li><a href="">Home</a></li>
-          <li><a href="">About</a></li>
-          <li><a href="">Contact Us</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
         <i class="fa-solid fa-bars menu-bar"></i>
       </div>
 
+      
       <div class="profile-pic">
         <img src="porfile.jpg" alt="My picture" />
       </div>
 
+      
       <div class="intro">
-        <h2>Hi! I'm <br />Amaro, Janwel </h2>
+        <h2>Hi! I'm <br />Amaro, Janwel</h2>
         <p>BS - INFORMATION TECHNOLOGY</p>
       </div>
     </div>
+
+    
+    <script>
+      const menuBar = document.querySelector(".menu-bar");
+      const navList = document.querySelector(".top-bar ul");
+
+      menuBar.addEventListener("click", () => {
+        navList.classList.toggle("active");
+      });
+    </script>
   </body>
 </html>
